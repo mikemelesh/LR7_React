@@ -1,0 +1,60 @@
+.deadline {
+  color: var(--color-text);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.deadline.deadline-overdue {
+  color: var(--accent-red);
+  font-weight: 600;
+}
+
+.delete-button {
+  background: transparent;
+  border: none;
+  color: #d32f2f;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  font-size: 18px;
+}
+
+.delete-button:hover {
+  background: rgba(211, 47, 47, 0.1);
+  transform: scale(1.1);
+}
+
+.editable-cell {
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+  display: inline-block;
+  min-width: 100px;
+}
+
+.editable-cell:hover {
+  background: var(--color-bg-light);
+}
+
+.edit-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 2px solid var(--color-primary);
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  background: var(--color-white);
+  transition: all 0.2s ease;
+}
+
+.edit-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(244, 181, 168, 0.2);
+}
+
+.edit-input[type="date"] {
+  cursor: pointer;
+}

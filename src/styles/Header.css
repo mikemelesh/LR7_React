@@ -1,0 +1,48 @@
+.app-header {
+  width: 100%;
+  background: var(--header-pink);
+  margin: -20px -20px 0 -20px;
+  padding: 0 20px;
+  margin-bottom: 24px;
+}
+
+.app-header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  padding: 16px 24px;
+}
+
+.header-link {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--color-text);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px 4px;
+  transition: color 0.2s ease;
+}
+
+.header-link:hover {
+  color: var(--accent-red);
+}
+
+.header-link.active {
+  color: var(--accent-red);
+}
+
+@media (max-width: 768px) {
+  .app-header-inner {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .header-link {
+    font-size: 14px;
+  }
+}
